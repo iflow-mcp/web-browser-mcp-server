@@ -1,5 +1,5 @@
 [project]
-name = "web-browser-mcp-server"
+name = "iflow-mcp_web-browser-mcp-server"
 version = "0.2.1"
 description = "Transform your AI applications with advanced web browsing capabilities through this Model Context Protocol (MCP) server"
 readme = "README.md"
